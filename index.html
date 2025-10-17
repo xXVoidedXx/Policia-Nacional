@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Policía Nacional | EV</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .fade-slide { opacity: 0; transform: translateY(20px); transition: opacity 1s ease, transform 1s ease; }
+    .fade-slide.show { opacity: 1; transform: translateY(0); }
+    .hover-float:hover { transform: translateY(-5px); transition: transform 0.3s ease; }
+    .glow-text { text-shadow: 0 0 10px rgba(255,255,255,0.6); }
+  </style>
+</head>
+
+<body class="bg-gray-50 font-sans">
+
+  <!-- NAVBAR -->
+  <header class="bg-[#0A2463] text-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+      <div class="flex items-center gap-4">
+        <div class="bg-white text-[#0A2463] font-bold rounded-full w-10 h-10 flex items-center justify-center">CNP</div>
+        <div>
+          <h1 class="font-bold">Policía Nacional | EV</h1>
+          <span class="text-sm text-gray-200">Emergency Valladolid</span>
+        </div>
+      </div>
+      <nav class="hidden md:flex gap-6">
+        <a href="#inicio" class="hover:text-gray-300">Inicio</a>
+        <a href="#historia" class="hover:text-gray-300">Historia</a>
+        <a href="#rangos" class="hover:text-gray-300">Rangos</a>
+        <a href="#divisiones" class="hover:text-gray-300">Divisiones</a>
+        <a href="#equipamiento" class="hover:text-gray-300">Equipamiento</a>
+        <a href="#reclutamiento" class="hover:text-gray-300">Reclutamiento</a>
+        <a href="#contacto" class="hover:text-gray-300">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="relative min-h-[650px] flex items-center justify-center bg-gradient-to-br from-[#0A2463] via-[#1E3A8A] to-[#0A2463] overflow-hidden text-white text-center px-6">
+    <div class="absolute inset-0 opacity-20">
+      <div class="absolute top-0 left-0 w-96 h-96 bg-white rounded-full filter blur-3xl"></div>
+      <div class="absolute bottom-0 right-0 w-96 h-96 bg-blue-400 rounded-full filter blur-3xl"></div>
+    </div>
+
+    <div class="relative max-w-4xl space-y-6 fade-slide">
+      <h1 class="text-6xl font-bold glow-text">Policía Nacional | EV</h1>
+      <p class="text-lg text-blue-100">“Honor, Lealtad y Servicio” — Protegiendo a la ciudadanía con compromiso y disciplina.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="#historia" class="bg-white text-[#0A2463] font-semibold px-6 py-3 rounded hover:bg-gray-100 hover-float">Conocer más →</a>
+        <a href="#reclutamiento" class="border-2 border-white text-white font-semibold px-6 py-3 rounded hover:bg-white hover:text-[#0A2463] hover-float">Únete al Cuerpo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTORIA -->
+  <section id="historia" class="py-20 bg-gray-50 fade-slide">
+    <div class="max-w-7xl mx-auto px-6 text-center space-y-8">
+      <h2 class="text-4xl font-bold">Historia del Cuerpo Nacional de Policía</h2>
+      <p class="text-gray-700 max-w-3xl mx-auto">
+        El Cuerpo Nacional de Policía tiene una larga trayectoria dedicada a la protección de los ciudadanos, el mantenimiento del orden y la lucha contra el crimen. 
+        En <strong>Emergency Valladolid</strong>, replicamos esa misma dedicación y espíritu de servicio, llevando los valores de disciplina, honor y profesionalidad a nuestro entorno virtual.
+        Nuestro compromiso es ofrecer una experiencia realista y formativa para todos aquellos que quieran servir y proteger.
+      </p>
+
+      <!-- TARJETAS CRONOLÓGICAS -->
+      <div class="grid md:grid-cols-4 gap-6 mt-12 text-left">
+        <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg hover-float">
+          <h3 class="text-xl font-bold mb-2">1824</h3>
+          <p class="font-semibold mb-1">Fundación</p>
+          <p class="text-gray-600 text-sm">Creación de la Policía General del Reino, inicio del legado de servicio a España.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg hover-float">
+          <h3 class="text-xl font-bold mb-2">1928</h3>
+          <p class="font-semibold mb-1">Reestructuración</p>
+          <p class="text-gray-600 text-sm">Reorganización y modernización de unidades y procedimientos operativos.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg hover-float">
+          <h3 class="text-xl font-bold mb-2">1986</h3>
+          <p class="font-semibold mb-1">Modernización</p>
+          <p class="text-gray-600 text-sm">Unificación del Cuerpo Superior de Policía y la Policía Nacional, consolidando escalas y unidades.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg hover-float">
+          <h3 class="text-xl font-bold mb-2">2025</h3>
+          <p class="font-semibold mb-1">Actualidad</p>
+          <p class="text-gray-600 text-sm">Cuerpo policial de élite con 30 efectivos en Emergency Valladolid, manteniendo tradición y excelencia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIRECCIÓN -->
+  <section class="py-16 bg-white text-center fade-slide">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-4xl font-bold mb-6">Dirección del Cuerpo</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="p-6 bg-blue-100 rounded-xl shadow hover:shadow-lg transition-all">
+          <h3 class="text-2xl font-semibold text-[#0A2463]">Director General</h3>
+          <p class="text-lg font-bold text-gray-800 mt-2">xXVoidedXx</p>
+        </div>
+        <div class="p-6 bg-blue-100 rounded-xl shadow hover:shadow-lg transition-all">
+          <h3 class="text-2xl font-semibold text-[#0A2463]">Subdirector General</h3>
+          <p class="text-lg font-bold text-gray-800 mt-2">Diego</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RANGOS -->
+  <section id="rangos" class="py-20 bg-gray-50 fade-slide">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-10">Rangos y Escalas</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <div class="p-6 rounded-xl shadow bg-gradient-to-br from-yellow-100 to-yellow-50 hover-float">
+          <h3 class="font-bold text-yellow-700 text-xl mb-2">Cargos Políticos</h3>
+          <p>🎖️ Director General<br>🎖️ Subdirector General</p>
+        </div>
+
+        <div class="p-6 rounded-xl shadow bg-gradient-to-br from-orange-100 to-orange-50 hover-float">
+          <h3 class="font-bold text-orange-700 text-xl mb-2">Alta Cúpula</h3>
+          <p>🏅 Director Adjunto<br>🏅 Jefe General<br>🏅 Jefe de División</p>
+        </div>
+
+        <div class="p-6 rounded-xl shadow bg-gradient-to-br from-red-100 to-red-50 hover-float">
+          <h3 class="font-bold text-red-700 text-xl mb-2">Distintivos de Cargos</h3>
+          <p>🥈 Jefe de Grupo<br>🥉 Jefe Superior<br>🥉 Jefe de Turno</p>
+        </div>
+
+        <div class="p-6 rounded-xl shadow bg-gradient-to-br from-blue-100 to-blue-50 hover-float">
+          <h3 class="font-bold text-blue-700 text-xl mb-2">Escala Superior</h3>
+          <p>🧑‍✈️ Jefe Adjunto<br>🤴 Comisario General<br>🤵 Comisario Superior<br>🤵 Comisario<br>🤵 Subcomisario</p>
+        </div>
+
+        <div class="p-6 rounded-xl shadow bg-gradient-to-br from-sky-100 to-sky-50 hover-float">
+          <h3 class="font-bold text-sky-700 text-xl mb-2">Escala Ejecutiva</h3>
+          <p>🚓 Inspector Jefe<br>🚓 Inspector<br>🚓 Inspector Primero<br>🚓 Inspector Segundo<br>🚓 Inspector en Pruebas</p>
+        </div>
+
+        <div class="p-6 rounded-xl shadow bg-gradient-to-br from-gray-100 to-gray-50 hover-float">
+          <h3 class="font-bold text-gray-700 text-xl mb-2">Escala Básica</h3>
+          <p>👮 Oficial de Policía<br>👮 Suboficial<br>👮 Policía Primero<br>👮 Policía Segundo<br>👮 Policía</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIVISIONES -->
+  <section id="divisiones" class="py-20 bg-white fade-slide">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-10">Divisiones del Cuerpo</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <div class="p-6 bg-blue-100 rounded-xl shadow hover:shadow-lg">
+          <h3 class="font-bold text-xl text-[#0A2463]">UIP</h3>
+          <p>Unidad de Intervención Policial — especialistas en control de masas y situaciones de alto riesgo.</p>
+        </div>
+
+        <div class="p-6 bg-blue-100 rounded-xl shadow hover:shadow-lg">
+          <h3 class="font-bold text-xl text-[#0A2463]">GEO</h3>
+          <p>Grupo Especial de Operaciones — intervenciones tácticas, rescates y misiones críticas.</p>
+        </div>
+
+        <div class="p-6 bg-blue-100 rounded-xl shadow hover:shadow-lg">
+          <h3 class="font-bold text-xl text-[#0A2463]">GOR</h3>
+          <p>Grupo Operativo de Respuesta — apoyo operativo en situaciones de emergencia urbana.</p>
+        </div>
+
+        <div class="p-6 bg-blue-100 rounded-xl shadow hover:shadow-lg">
+          <h3 class="font-bold text-xl text-[#0A2463]">GOIT</h3>
+          <p>Grupo Operativo de Intervenciones Tecnológicas — delitos informáticos y seguridad digital.</p>
+        </div>
+
+        <div class="p-6 bg-blue-100 rounded-xl shadow hover:shadow-lg">
+          <h3 class="font-bold text-xl text-[#0A2463]">UPR</h3>
+          <p>Unidad de Prevención y Reacción — despliegues rápidos y refuerzo operativo en grandes eventos.</p>
+        </div>
+
+        <div class="p-6 bg-blue-100 rounded-xl shadow hover:shadow-lg">
+          <h3 class="font-bold text-xl text-[#0A2463]">UAP</h3>
+          <p>Unidad de Apoyo Policial — asistencia logística y coordinación en operaciones.</p>
+        </div>
+
+        <div class="p-6 bg-blue-100 rounded-xl shadow hover:shadow-lg md:col-span-3">
+          <h3 class="font-bold text-xl text-[#0A2463]">GAC</h3>
+          <p>Grupo de Atención Ciudadana — primeros en la línea de contacto con la comunidad, siempre al servicio del ciudadano.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPAMIENTO -->
+  <section id="equipamiento" class="py-20 bg-gray-50 fade-slide">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-10">Equipamiento Oficial</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg">
+          <h3 class="font-bold text-[#0A2463] text-xl mb-2">🔫 Glock 19</h3>
+          <p>Pistola semiautomática de dotación estándar, ligera y fiable.</p>
+        </div>
+        <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg">
+          <h3 class="font-bold text-[#0A2463] text-xl mb-2">⚔️ BCM 11" Tactical</h3>
+          <p>Fusil táctico de asalto, alta precisión y versatilidad en intervenciones.</p>
+        </div>
+        <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg">
+          <h3 class="font-bold text-[#0A2463] text-xl mb-2">💥 Flashbang</h3>
+          <p>Granada de aturdimiento no letal, usada para operaciones tácticas.</p>
+        </div>
+        <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg md:col-span-3">
+          <h3 class="font-bold text-[#0A2463] text-xl mb-2">📡 Radio Policial</h3>
+          <p>Comunicación táctica segura para coordinación entre unidades en tiempo real.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECLUTAMIENTO -->
+  <section id="reclutamiento" class="py-20 bg-white fade-slide">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-10">Reclutamiento</h2>
+      <div class="grid md:grid-cols-2 gap-10 text-left">
+
+        <div class="bg-gray-50 p-8 rounded-xl shadow hover-float">
+          <h3 class="text-2xl font-bold text-[#0A2463] mb-3 flex items-center gap-2">📋 Requisitos</h3>
+          <ul class="space-y-2 text-gray-700">
+            <li>✅ Tener 12+ años.</li>
+            <li>✅ Respetar la normativa del servidor.</li>
+            <li>✅ Mostrar compromiso y madurez.</li>
+          </ul>
+        </div>
+
+        <div class="bg-gray-50 p-8 rounded-xl shadow hover-float">
+          <h3 class="text-2xl font-bold text-[#0A2463] mb-3 flex items-center gap-2">🧩 Proceso de Selección</h3>
+          <ol class="list-decimal list-inside space-y-2 text-gray-700">
+            <li>Registro y solicitud.</li>
+            <li>Pruebas teóricas.</li>
+            <li>Pruebas prácticas.</li>
+            <li>Formación inicial en academia.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPOSITAR -->
+  <section id="opositar" class="py-20 bg-blue-50 fade-slide text-center">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-4xl font-bold mb-6 text-[#0A2463]">¿Cómo Opositar?</h2>
+      <p class="text-gray-700 mb-6">
+        Si deseas formar parte del Cuerpo Nacional de Policía en Emergency Valladolid, entra a nuestro servidor de Discord.
+        Allí encontrarás toda la información necesaria sobre el proceso de ingreso y entrenamiento.
+      </p>
+      <a href="https://discord.gg/XGJVJEcqhc" target="_blank"
+         class="inline-block bg-[#0A2463] text-white font-bold px-6 py-3 rounded hover:bg-blue-800 hover-float">
+        Unirse al Discord
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="py-16 bg-gray-50 fade-slide text-center">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-4 text-[#0A2463]">Contacto</h2>
+      <p class="text-gray-700 mb-4">Para cualquier consulta o información: <br><a href="mailto:policianacional.ev@gmail.com" class="text-blue-600 hover:underline">policianacional.ev@gmail.com</a></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0A2463] text-white text-center py-8 mt-12">
+    <p>Realizado por xXVoidedXx | Emergency Valladolid 2025</p>
+  </footer>
+
+  <script>
+    // Animación de fade-slide
+    const faders = document.querySelectorAll('.fade-slide');
+    const appearOptions = { threshold: 0.3 };
+    const appearOnScroll = new IntersectionObserver(function(entries, observer){
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, appearOptions);
+
+    faders.forEach(fader => {
+      appearOnScroll.observe(fader);
+    });
+  </script>
+
+</body>
+</html>
